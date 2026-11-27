@@ -2,13 +2,13 @@ day
 
 i work on ![beekeeper](https://img.shields.io/badge/beekeeper-000000?logo=beekeeper-studio) :)
 
-in my free time i like to mess around with systems programming languages like ![odin](https://img.shields.io/badge/odin-000000?logo=odin)
+in my free time i like to mess around with systems programming languages like odin
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=not-night-but&theme=dark-aura&hide_border=true)](https://git.io/streak-stats)
 
 <!--
 **not-night-but/not-night-but** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+![odin](https://img.shields.io/badge/odin-000000?logo=odin)
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
